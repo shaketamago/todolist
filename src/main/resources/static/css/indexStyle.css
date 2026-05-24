@@ -1,0 +1,70 @@
+@charset "UTF-8";
+
+body{
+    text-align: center;
+}
+
+h1{
+    margin-bottom: 30px;
+}
+
+table{
+    margin: auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+th{
+    background-color: rgb(192, 192, 192);
+}
+
+.button-area {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.button-left {
+    display: flex;
+    gap: 10px;
+}
+
+.button-right {
+    display: flex;
+}
+
+button{
+    width: 140px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.normal-button{
+    background-color: #4a90e2;
+	color: white;
+	font-weight: bold;
+	
+}
+
+.insert-button{
+    background-color: rgb(128, 255, 255);
+    color:black;
+    font-weight: bold;
+}

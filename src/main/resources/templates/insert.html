@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>TODO登録</title>
+<link rel="stylesheet" th:href="@{/css/insertStyle.css}">
+</head>
+<body>
+	
+	<h1>TODO登録画面</h1>
+
+	<form class="form-area" th:action="@{/create}"
+	      method="post" th:object="${todoForm}">
+	
+	    <div class="input-area">
+	        <label>ユーザー名</label>
+	        <input type="text" th:field="*{user}">
+	
+	    </div>
+	
+	    <div class="input-area">
+	        <label>期限</label>
+	        <input type="date" th:field="*{deadLine}">
+	
+	    </div>
+	
+	    <div class="input-area">
+	        <label>タスク内容</label>
+	        <textarea th:field="*{content}"></textarea>
+	
+	        <!-- エラー表示 -->
+	        <div  th:if="${#fields.hasErrors('content')}" 
+				th:errors="*{content}" style="color:red">
+	        
+			</div>
+	
+	    </div>
+	
+	    <div class="button-area">
+	        <button type="submit" class="insert-button">登録</button>
+	
+	    </div>
+	
+	</form>
+	
+	<br>
+	<a th:href="@{/}">
+	    <button>TOPへ戻る</button>
+	</a>
+
+</body>
+</html>
